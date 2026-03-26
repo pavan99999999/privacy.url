@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referral Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            width: 300px;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: gray;
+            font-size: 14px;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: #4facfe;
+            border: none;
+            color: white;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #007bff;
+        }
+
+        .ref-code {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Invite & Earn 🎉</h1>
+    <p>Share your referral link and earn rewards!</p>
+
+    <div class="ref-code">
+        Code: PAVAN123
+    </div>
+
+    <button class="btn" onclick="redirectUser()">Join Now</button>
+</div>
+
+<script>
+    function redirectUser() {
+        // 🔥 Put your referral link here
+        window.location.href = "https://your-app-link.com?ref=PAVAN123";
+    }
+</script>
+
+</body>
+</html>
